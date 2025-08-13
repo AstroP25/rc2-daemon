@@ -11,4 +11,4 @@ RUN apt update \
 && apt install -y libicu-dev libsdl2-dev \
 && echo "Build Architecture is ${TARGETARCH}" 
 
-CMD ["/bin/sh"]
+CMD ["./daemon","-c","config.yml"]
